@@ -37,7 +37,8 @@ in the program reads the clock, the network or the environment.
   violet leaf for the powdery iris-violet heart, leather accord for the warm base, papyrus for the
   dry papery edge.
 - **Method**: one beaker, stir, swirl, four weeks maceration in a dark cupboard, filter, two weeks
-  cure, then a patch test before wider wear.
+  cure, then a patch test before wider wear. Weigh the eight fragrance materials first so they can
+  be stirred together before the alcohol and water go in; the finished batch is about 100 g.
 
 ## License
 
